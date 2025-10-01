@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valoración Profesional de Edificación - Ciudad Bolívar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Minimal global styles, Tailwind preferred */
+        body {
+            font-family: 'Montserrat', sans-serif;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/client": "https://esm.sh/react-dom@18.2.0/client",
+    "react": "https://esm.sh/react@18.2.0",
+    "chart.js": "https://esm.sh/chart.js@4.4.2"
+  }
+}
+</script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-[#f5f5f5] text-[#333333]">
+    <div id="root"></div>
+    <script type="text/babel" data-type="module">
+        import React, { useEffect, useRef } from 'react';
+        import ReactDOM from 'react-dom/client';
+        import { Chart, registerables } from 'chart.js';
+
+        Chart.register(...registerables);
+
+        // --- Component: Cover ---
+        const Cover = () => {
+          return (
+            <div className="cover bg-white text-[#333333] min-h-screen flex flex-col justify-between text-center relative p-8 md:p-4">
+              <div className="absolute top-5 right-5 w-[150px]">
+                <img src="https://page1.genspark.site/v1/base64_upload/f7ead9fbc5d3b5c8e6ca5edf05233900" alt="Afiliada a la Cámara Inmobiliaria" className="w-full" />
+              </div>
+
+              <div className="container mx-auto">
+                <div className="flex justify-center mx-auto mb-10 max-w-[400px]">
+                  <img src="https://page1.genspark.site/v1/base64_upload/bdf03e4d148c01dccd0a86bdad9ae477" alt="Ledezma Asesores Logo" className="w-full" />
+                </div>
+
+                <div className="flex justify-center space-x-12 mb-12">
+                  <div className="text-center">
+                    <div className="w-12 h-12 rounded-full bg-[#1a4e7e] flex items-center justify-center mx-auto">
+                      <i className="fas fa-building text-white text-xl"></i>
+                    </div>
+                  </div>
+                  <div className="text-center">
+                    <div className="w-12 h-12 rounded-full bg-[#1a4e7e] flex items-center justify-center mx-auto">
+                      <i className="fas fa-gavel text-white text-xl"></i>
+                    </div>
+                  </div>
+                  <div className="text-center">
+                    <div className="w-12 h-12 rounded-full bg-[#1a4e7e] flex items-center justify-center mx-auto">
+                      <i className="fas fa-dollar-sign text-white text-xl"></i>
+                    </div>
+                  </div>
+                </div>
+
+                <h1 className="text-3xl md:text-4xl text-center text-[#1a4e7e] font-semibold border-b-3 border-[#d4af37] pb-2.5 mb-7">VALORACIÓN PROFESIONAL DE EDIFICACIÓN RESIDENCIAL - COMERCIAL</h1>
+
+                <div className="flex justify-center">
+                  <div className="bg-[#f0f7ff] py-2.5 px-5 rounded-md border-l-4 border-[#1a4e7e] inline-block mb-10">
+                    <i className="fas fa-map-marker-alt mr-2 text-[#1a4e7e]"></i>
+                    <span>Avenida Moreno de Mendoza - CIUDAD BOLÍVAR</span>
+                  </div>
+                </div>
+
+                <div className="bg-[#f9f9f9] p-5 rounded-lg mt-10">
+                  <h3 className="text-xl font-semibold mb-4 text-center">Información de Contacto</h3>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div className="flex items-center mb-3">
+                      <span className="text-[#1a4e7e] w-6 text-center mr-2.5"><i className="fas fa-map-marker-alt"></i></span>
+                      <span>Calle Vidal, Centro Comercial El Progreso, Piso 1, Local No. 2, Ciudad Bolívar, Estado Bolívar</span>
+                    </div>
+                    <div className="flex items-center mb-3">
+                      <span className="text-[#1a4e7e] w-6 text-center mr-2.5"><i className="fas fa-phone"></i></span>
+                      <span>Teléfono CANTV: 0285-6541410</span>
+                    </div>
+                    <div className="flex items-center mb-3">
+                      <span className="text-[#1a4e7e] w-6 text-center mr-2.5"><i className="fab fa-whatsapp"></i></span>
+                      <span>Teléfono Oficina / Whatsapp: 0424-9188861</span>
+                    </div>
+                    <div className="flex items-center mb-3">
+                      <span className="text-[#1a4e7e] w-6 text-center mr-2.5"><i className="fas fa-envelope"></i></span>
+                      <span>Email: <a href="/cdn-cgi/l/email-protection" className="__cf_email__" data-cfemail="583f3d2a3d363b313918343d3c3d223539392b3d2b372a3d2b763b3735">[email&#160;protected]</a></span>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="mt-12 flex justify-between items-center">
+                  <div>
+                    <h4 className="font-medium text-gray-700">Análisis de Valoración de Edificación</h4>
+                    <p className="text-sm text-gray-500">Informe preparado por Périto Avaluador Profesional</p>
+                  </div>
+                  <div className="flex items-center bg-blue-100 py-1 px-4 rounded-full">
+                    <i className="fas fa-user-tie text-blue-700 mr-2"></i>
+                    <span className="text-blue-700 font-medium">Asesoría Inmobiliaria Profesional</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          );
+        };
+        
+        // --- Component: ValuationReport ---
+        const setupChart = (canvasRef, chartInstanceRef, config) => {
+            if (canvasRef.current) {
+                if (chartInstanceRef.current) {
+                    chartInstanceRef.current.destroy();
+                }
+                const ctx = canvasRef.current.getContext('2d');
+                if (ctx) {
+                    chartInstanceRef.current = new Chart(ctx, config);
+                }
+            }
+        };
+        
+        const ValuationReport = () => {
+            const marketValueComparisonChartRef = useRef(null);
+            const marketValueComparisonChartInstance = useRef(null);
+        
+            // Exchange Rate for June 2019 (Source: BCV Historical Data)
+            const BSS_TO_USD_RATE = 7363.35;
+        
+            const parseBsS = (value) => {
+                return parseFloat(value.replace(/\./g, '').replace(',', '.'));
+            };
+        
+            const costIncidenceData = [
+                { item: 'Trabajos Preliminares', percentage: '0,91', value: '62.692,30' },
+                { item: 'Infraestructura', percentage: '9,14', value: '627.555,09' },
+                { item: 'Superestructura', percentage: '25,02', value: '1.717.342,00' },
+                { item: 'Instalaciones Sanitarias', percentage: '8,11', value: '556.629,49' },
+                { item: 'Instalaciones Eléctricas', percentage: '7,59', value: '520.989,92' },
+                { item: 'Paredes', percentage: '7,90', value: '542.401,83' },
+                { item: 'Revest. y Acabado Interno', percentage: '3,20', value: '219.576,86' },
+                { item: 'Revest. y Acabado Externo', percentage: '1,08', value: '74.129,43' },
+                { item: 'Pavimento', percentage: '9,17', value: '629.217,78' },
+                { item: 'Carpintería', percentage: '0,65', value: '44.277,10' },
+                { item: 'Herrería', percentage: '10,69', value: '733.766,58' },
+                { item: 'Cerrajería', percentage: '0,53', value: '36.074,49' },
+                { item: 'Impermeabilización', percentage: '2,97', value: '203.931,13' },
+                { item: 'Pintura', percentage: '1,68', value: '114.992,30' },
+                { item: 'Vidrios', percentage: '0,53', value: '36.698,50' },
+                { item: 'Artefactos Sanitarios', percentage: '0,89', value: '61.267,56' },
+                { item: 'Sistema de Bombeo', percentage: '0,91', value: '62.333,66' },
+                { item: 'Otros Equipos', percentage: '4,69', value: '322.018,23' },
+                { item: 'Obras Exteriores', percentage: '4,34', value: '297.735,54' },
+            ].map(item => ({
+                ...item,
+                valueUSD: (parseBsS(item.value) / BSS_TO_USD_RATE).toFixed(2)
+            }));
+            
+            const totalBsS = 6863630.80;
+            const totalUSD = (totalBsS / BSS_TO_USD_RATE).toFixed(2);
+        
+            useEffect(() => {
+                const marketValueComparisonChartConfig = {
+                    type: 'bar',
+                    data: {
+                        labels: ['Valor Real Global Calculado', 'Precio de Promoción Sugerido (Edif. Completa)'],
+                        datasets: [{
+                            label: 'Precio en USD',
+                            data: [309529.62, 100000],
+                            backgroundColor: ['rgba(54, 162, 235, 0.6)', 'rgba(255, 99, 132, 0.6)'],
+                            borderColor: ['rgba(54, 162, 235, 1)', 'rgba(255, 99, 132, 1)'],
+                            borderWidth: 1
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            title: { display: true, text: 'Comparación de Valores del Inmueble (USD)' },
+                            legend: { display: false },
+                            tooltip: {
+                                callbacks: {
+                                    label: function (context) {
+                                        return '$' + context.raw.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+                                    }
+                                }
+                            }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                ticks: {
+                                    callback: function (value) {
+                                        return '$' + parseFloat(value).toLocaleString('en-US');
+                                    }
+                                }
+                            }
+                        }
+                    }
+                };
+                setupChart(marketValueComparisonChartRef, marketValueComparisonChartInstance, marketValueComparisonChartConfig);
+        
+                return () => {
+                    if (marketValueComparisonChartInstance.current) {
+                        marketValueComparisonChartInstance.current.destroy();
+                        marketValueComparisonChartInstance.current = null;
+                    }
+                };
+            }, []);
+        
+            return (
+                <>
+                    {/* Valuation Summary */}
+                    <div className="p-8 mb-4 rounded-lg bg-white">
+                        <h2 className="text-[#1e3c72] border-b-2 border-[#1e3c72] pb-2 mb-6 text-2xl font-bold">RESUMEN DE VALORACIÓN</h2>
+                        <p className="mb-6">El siguiente desglose presenta el valor técnico de las bienhechurías y el terreno que componen la edificación, calculado mediante métodos de mercado y reposición.</p>
+                        <div className="bg-gray-50 p-6 rounded-lg border border-gray-200 grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4">
+                            <div className="flex justify-between items-center border-b pb-2"><span>Local Comercial (160 M²)</span><span className="font-bold">$51,086.57</span></div>
+                            <div className="flex justify-between items-center border-b pb-2"><span>6 Habitaciones (19.26 M² c/u - Total)</span><span className="font-bold">$41,061.36</span></div>
+                            <div className="flex justify-between items-center border-b pb-2"><span>Área de Cocina Común (60 M²)</span><span className="font-bold">$7,484.93</span></div>
+                            <div className="flex justify-between items-center border-b pb-2"><span>12 Apartamentos (100 M² c/u - Total)</span><span className="font-bold">$199,562.52</span></div>
+                            <div className="flex justify-between items-center border-b pb-2"><span>Terreno (318.75 M²)</span><span className="font-bold">$10,334.24</span></div>
+                        </div>
+                         <div className="bg-blue-50 p-6 rounded-lg text-center mt-6">
+                            <h3 className="text-xl font-semibold mb-2">Valor Real Global Aproximado</h3>
+                            <p className="text-4xl font-bold text-blue-800 mb-2">$309,529.62 USD</p>
+                            <p className="text-sm text-gray-600">TRESCIENTOS NUEVE MIL QUINIENTOS VEINTINUEVE DÓLARES CON 62/100 CTVS.</p>
+                        </div>
+                    </div>
+        
+                    {/* Valuation Methodology */}
+                    <div className="p-8 mb-4 rounded-lg bg-white">
+                        <h2 className="text-[#1e3c72] border-b-2 border-[#1e3c72] pb-2 mb-6 text-2xl font-bold">METODOLOGÍA DE VALORACIÓN</h2>
+                        <p className="mb-6">Para la obtención del valor actual, se utilizaron 2 métodos los cuales se describen a continuación:</p>
+                        <div className="space-y-6">
+                            <div className="bg-gray-50 p-4 rounded-lg">
+                                <h3 className="text-lg font-semibold text-gray-800 mb-2">a) Método del Mercado (Terreno)</h3>
+                                <p className="text-gray-700 leading-relaxed">Se realizó una investigación de las últimas operaciones de venta de parcelas en el sector y en sectores similares, en la Oficina de Registro Público Inmobiliario de Ciudad Bolívar, procediendo a su vez a analizar, estudiar y actualizar los datos obtenidos, lo cual nos arrojó valores que estaban muy por debajo del precio de ofertas de ventas, motivo por el cual, se utilizaron solo estas últimas, analizándolas, estudiándolas y actualizándolas a través de una serie de ajustes, como el de superficie de terreno y el factor de negociación. Estos factores de ajuste se basan en el concepto de homologación para hacer comparables bienes que son parecidos, pero no idénticos.</p>
+                            </div>
+                            <div className="bg-gray-50 p-4 rounded-lg">
+                                <h3 className="text-lg font-semibold text-gray-800 mb-2">b) Método de Ross Heidecke (Bienhechurías)</h3>
+                                <p className="text-gray-700 leading-relaxed">Diseñado exclusivamente para calcular la depreciación en la valoración de la construcción, teniendo como ventaja sobre otros métodos, la consideración del estado de conservación de las mismas. El <strong>Valor de Reposición</strong> usado fue la <strong>Guía de PROMERCA CONSULTORES (ANTES CINPRONET)</strong>, acorde a la tipología de construcción del Inmueble en Estudio, la cual es la <strong>tipología número 81.- COMERCIO CONSTRUCCION TRADICIONAL - 02 PISOS, REPORTE JUNIO 2019</strong>, la cual fue Adaptada y Actualizada al 29/09/2025 para hacerla similar a las bienhechurías.</p>
+                            </div>
+                        </div>
+                        <div className="mt-8">
+                            <h3 className="text-lg font-semibold text-gray-800 mb-4">Referencial del Terreno Utilizado</h3>
+                             <div className="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-lg">
+                                <i className="fas fa-map-pin mr-2 text-blue-600"></i>
+                                <p className="italic text-gray-800 inline">"Un terreno ubicado en plena avenida Rotary, al lado de la Farmacia Romar de Vista Hermosa, que posee una superficie de 404 M2, cercado con muro perimetral de bloques de cemento y con portón de hierro manual para el acceso. Dicho inmueble se vendió en <strong>$15.000</strong> en septiembre del año 2.021."</p>
+                            </div>
+                        </div>
+                    </div>
+        
+                    {/* Observations */}
+                    <div className="p-8 mb-4 rounded-lg bg-white">
+                        <h2 className="text-[#1e3c72] border-b-2 border-[#1e3c72] pb-2 mb-6 text-2xl font-bold">OBSERVACIONES GENERALES</h2>
+                        <p className="mb-6">La variabilidad en los precios de venta se debe a varios factores claves que deben considerarse al determinar el valor de negociación de un inmueble:</p>
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div className="flex items-start space-x-4 p-4 bg-gray-50 rounded-lg">
+                                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-blue-100 flex items-center justify-center"><i className="fas fa-paint-roller text-2xl text-blue-600"></i></div>
+                                <div><h4 className="font-semibold text-lg">1. Acabados</h4><p className="text-gray-600 text-sm">Influyen directamente en la percepción de calidad y estética. Acabados modernos y de alta calidad atraen a más compradores y justifican un precio más alto.</p></div>
+                            </div>
+                            <div className="flex items-start space-x-4 p-4 bg-gray-50 rounded-lg">
+                                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-green-100 flex items-center justify-center"><i className="fas fa-shield-alt text-2xl text-green-600"></i></div>
+                                <div><h4 className="font-semibold text-lg">2. Estado de Conservación</h4><p className="text-gray-600 text-sm">Un inmueble bien mantenido, sin daños visibles o problemas estructurales, se valorará más que uno que requiera reparaciones significativas.</p></div>
+                            </div>
+                            <div className="flex items-start space-x-4 p-4 bg-gray-50 rounded-lg">
+                                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-yellow-100 flex items-center justify-center"><i className="fas fa-tools text-2xl text-yellow-600"></i></div>
+                                <div><h4 className="font-semibold text-lg">3. Mantenimiento</h4><p className="text-gray-600 text-sm">La regularidad y calidad del mantenimiento (sistemas eléctricos, fontería) se perciben como más valiosos y ofrecen tranquilidad al comprador.</p></div>
+                            </div>
+                            <div className="flex items-start space-x-4 p-4 bg-gray-50 rounded-lg">
+                                <div className="flex-shrink-0 w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center"><i className="fas fa-couch text-2xl text-purple-600"></i></div>
+                                <div><h4 className="font-semibold text-lg">4. Amoblado o no</h4><p className="text-gray-600 text-sm">Ofrece la posibilidad de mudarse de inmediato, lo que representa un ahorro de tiempo y dinero valorado por muchos compradores.</p></div>
+                            </div>
+                        </div>
+                        <div className="mt-8 bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
+                            <p className="text-center font-medium text-gray-800"><strong>En resumen:</strong> la combinación de estos factores es determinante en el valor de un inmueble. Evaluar correctamente estos aspectos es esencial para establecer un precio de negociación justo y competitivo.</p>
+                        </div>
+                    </div>
+        
+                    {/* Legal Analysis */}
+                    <div className="p-8 mb-4 rounded-lg bg-white">
+                        <h2 className="text-[#1e3c72] border-b-2 border-[#1e3c72] pb-2 mb-6 text-2xl font-bold">ANÁLISIS DE LA CONDICIÓN JURÍDICA</h2>
+                         <div className="bg-red-50 p-6 rounded-lg border-l-4 border-red-500">
+                            <h3 className="text-xl font-semibold mb-3 flex items-center"><i className="fas fa-gavel mr-2 text-red-700"></i>Impacto Jurídico en la Comercialización</h3>
+                            <p className="mb-4">Un aspecto jurídico fundamental del inmueble tiene una incidencia directa sobre su valor de mercado y su potencial de comercialización. El inmueble se rige por la <strong>Ley de Propiedad Horizontal</strong>, pero para la venta individual de sus unidades (apartamentos, local) es imperativo obtener el <strong>Título Supletorio de Bienhechurías</strong> y protocolizar el <strong>Documento de Condominio</strong>.</p>
+                            <p className="font-semibold">La ausencia de estos documentos impide la venta fraccionada y obliga a que la comercialización se realice como un monobloque o una sola unidad.</p>
+                            <div className="mt-4">
+                                <h4 className="font-bold text-red-800">Consecuencias Directas:</h4>
+                                <ul className="list-disc pl-5 mt-2 space-y-1">
+                                    <li><strong>Restricción Severa de la Liquidez:</strong> El precio total es inaccesible para la mayoría de los compradores del mercado.</li>
+                                    <li><strong>Reducción del Universo de Compradores:</strong> Se limita a un nicho muy escaso de grandes inversionistas capaces de adquirir la edificación completa.</li>
+                                    <li><strong>Baja Demanda Comprobable:</strong> No existe una demanda activa en el mercado local para edificaciones completas de este tipo.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+        
+                    {/* Pricing Strategy */}
+                    <div className="p-8 mb-4 rounded-lg bg-white">
+                        <h2 className="text-[#1e3c72] border-b-2 border-[#1e3c72] pb-2 mb-6 text-2xl font-bold">ESTRATEGIA DE PRECIOS Y VALOR DE MERCADO</h2>
+                        <p className="mb-6">El valor de mercado en Venezuela actualmente oscila entre un 40% y un 80% por debajo del valor real técnico. Dada la situación jurídica del inmueble, se plantea una estrategia de venta agresiva para el bloque completo.</p>
+                        
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            {/* Immediate Sale Scenario */}
+                            <div className="bg-green-50 border-l-4 border-green-500 p-8 rounded-lg text-center flex flex-col justify-between">
+                                <div>
+                                   <h3 className="text-2xl font-semibold mb-2 text-green-800">Supuesto de Venta Inmediata</h3>
+                                    <p className="text-sm text-gray-600 mb-4">(Venta de la edificación completa, sin adecuación legal)</p>
+                                    <p className="text-5xl font-bold text-green-900 my-4">$100,000</p>
+                                    <p className="text-xl font-semibold text-gray-700">TOTALMENTE NEGOCIABLE</p>
+                                </div>
+                                <div className="mt-4">
+                                     <p className="text-lg text-gray-600">Se recomienda ofrecer amplias <strong>facilidades de pago</strong>.</p>
+                                </div>
+                            </div>
+                            
+                            {/* Potential Sale by Unit Scenario */}
+                             <div className="bg-blue-50 border-l-4 border-blue-500 p-6 rounded-lg">
+                                <h3 className="text-xl font-semibold mb-4 text-blue-800">Potencial de Venta por Unidad</h3>
+                                <p className="text-sm text-gray-600 mb-4">(Valores de mercado sugeridos tras regularización legal)</p>
+                                <div className="space-y-3">
+                                    <div className="flex justify-between items-center bg-white p-3 rounded-md shadow-sm">
+                                        <span className="font-medium">Local Comercial:</span>
+                                        <span className="font-bold text-blue-900">$28,000</span>
+                                    </div>
+                                    <div className="flex justify-between items-center bg-white p-3 rounded-md shadow-sm">
+                                        <span className="font-medium">Por Habitación:</span>
+                                        <span className="font-bold text-blue-900">$5,000</span>
+                                    </div>
+                                    <div className="flex justify-between items-center bg-white p-3 rounded-md shadow-sm">
+                                        <span className="font-medium">Por Apartamento:</span>
+                                        <span className="font-bold text-blue-900">$11,000</span>
+                                    </div>
+                                </div>
+                                 <p className="text-xs text-gray-500 mt-4 text-center">Estos valores son negociables y requerirían la inversión en los trámites legales correspondientes.</p>
+                            </div>
+                        </div>
+        
+                        <div className="mt-8 h-[250px] md:h-[350px] flex justify-center">
+                            <canvas ref={marketValueComparisonChartRef} className="max-w-full"></canvas>
+                        </div>
+                    </div>
+        
+                     {/* Recommendations */}
+                    <div className="p-8 mb-4 rounded-lg bg-white">
+                        <h2 className="text-[#1e3c72] border-b-2 border-[#1e3c72] pb-2 mb-6 text-2xl font-bold">RECOMENDACIONES ESTRATÉGICAS</h2>
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <div className="bg-gray-50 p-4 rounded-lg text-center">
+                                <i className="fas fa-file-signature text-3xl text-blue-600 mb-3"></i>
+                                <h4 className="font-semibold mb-2">1. Adecuación Legal</h4>
+                                <p className="text-sm">Realizar el Título Supletorio y el Documento de Condominio para permitir la venta por unidades, maximizando el valor y la liquidez del activo a largo plazo.</p>
+                            </div>
+                            <div className="bg-gray-50 p-4 rounded-lg text-center">
+                                <i className="fas fa-broom text-3xl text-green-600 mb-3"></i>
+                                <h4 className="font-semibold mb-2">2. Mantenimiento y Orden</h4>
+                                <p className="text-sm">Garantizar que el inmueble se mantenga en óptimas condiciones de limpieza y orden para incrementar el valor percibido y facilitar las visitas.</p>
+                            </div>
+                            <div className="bg-gray-50 p-4 rounded-lg text-center">
+                                <i className="fas fa-lightbulb text-3xl text-yellow-500 mb-3"></i>
+                                <h4 className="font-semibold mb-2">3. Optimización de Iluminación</h4>
+                                <p className="text-sm">Aprovechar la luz natural y mejorar la artificial para proyectar una sensación de amplitud, calidez y modernidad que atraiga a los compradores.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    {/* Technical Annex */}
+                    <div className="p-8 mb-4 rounded-lg bg-white">
+                        <h2 className="text-[#1e3c72] border-b-2 border-[#1e3c72] pb-2 mb-6 text-2xl font-bold">ANEXO TÉCNICO - TIPOLOGÍA PROMERCA 81</h2>
+                        <p className="mb-6">A continuación se detalla la información base utilizada para el cálculo del valor de reposición, según el reporte de Junio 2019 de PROMERCA CONSULTORES.</p>
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                            <div className="bg-gray-50 p-6 rounded-lg">
+                                <h3 className="text-lg font-semibold text-gray-800 mb-4">CARACTERÍSTICAS CONSTRUCTIVAS</h3>
+                                <ul className="space-y-3 text-sm text-gray-700">
+                                    <li><strong>Sistema estructural:</strong> Fundaciones directas y aisladas, vigas de riostra, columnas, vigas, losas macizas con concreto Rcc 210 Kg/cm2, barras de acero Rat 2100 Kg/cm2, malla trucson. losa de tabelones de arcilla y perfiles IPN.</li>
+                                    <li><strong>Instalaciones sanitarias:</strong> Tuberia de agua blanca en astm. e iso II aguas negras en H.F. y ventilacion en H.G.</li>
+                                    <li><strong>Instalaciones eléctricas y otros equipos:</strong> Tuberia E.M.T. y P.V.C. cable TW trenzado, tablero de 8 y 10 circuitos, lamparas de emergencia, sistema contra incendios.</li>
+                                    <li><strong>Paredes:</strong> bloques huecos de arcilla.</li>
+                                    <li><strong>Revestimientos:</strong> friso acabado liso y porcelana de color en interiores. friso acaba-do salpicado en exteriores.</li>
+                                    <li><strong>Pavimentos:</strong> Piso de cemento acabado liso y granito en pisos y escaleras, rodapie de vinyl.</li>
+                                    <li><strong>Carpinteria:</strong> Puertas de madera entamborada y pasamanos de madera.</li>
+                                    <li><strong>Herreria y cerrajeria:</strong> Puertas entamboradas metalicas y tipo santa maria, marcos, ven tanas, basculantes, tabiques, rejas y barandas metalicas.</li>
+                                    <li><strong>Impermeabilización y pintura:</strong> Pintura reflectante sobre impermeabilizacion en caliente. caucho interior texturizada, esmalte en elementos metalicos, barniz en madera.</li>
+                                    <li><strong>Artefactos y accesorios sanitarios:</strong> W.C., lavamanos, linea media.</li>
+                                    <li><strong>Sistema de bombeo:</strong> 01 bomba 20 h.p. para caso de incendio.</li>
+                                    <li><strong>Obras exteriores:</strong> Aceras y cunetas.</li>
+                                </ul>
+                            </div>
+                            <div className="bg-gray-50 p-6 rounded-lg">
+                                <h3 className="text-lg font-semibold text-gray-800 mb-4">INCIDENCIA DE COSTOS POR PARTE DE OBRA</h3>
+                                <div className="overflow-x-auto">
+                                    <table className="w-full text-sm text-left text-gray-500">
+                                        <thead className="text-xs text-gray-700 uppercase bg-gray-200">
+                                            <tr>
+                                                <th scope="col" className="px-4 py-2">Descripción P.O.</th>
+                                                <th scope="col" className="px-4 py-2 text-right">%</th>
+                                                <th scope="col" className="px-4 py-2 text-right">Bs.S (M²)</th>
+                                                <th scope="col" className="px-4 py-2 text-right">USD (M²)</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            {costIncidenceData.map((row, index) => (
+                                                <tr key={index} className="bg-white border-b">
+                                                    <td className="px-4 py-1.5 font-medium text-gray-900 whitespace-nowrap">{row.item}</td>
+                                                    <td className="px-4 py-1.5 text-right">{row.percentage}</td>
+                                                    <td className="px-4 py-1.5 text-right">{row.value}</td>
+                                                    <td className="px-4 py-1.5 text-right font-medium text-blue-800">${parseFloat(row.valueUSD).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2})}</td>
+                                                </tr>
+                                            ))}
+                                            <tr className="font-bold bg-gray-200 text-gray-800">
+                                                <td className="px-4 py-2">TOTAL (M²)</td>
+                                                <td className="px-4 py-2 text-right">100,00</td>
+                                                <td className="px-4 py-2 text-right">6.863.630,80</td>
+                                                <td className="px-4 py-2 text-right font-medium text-blue-800">${parseFloat(totalUSD).toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2})}</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                     <p className="text-xs text-gray-500 mt-2 text-right">
+                                        *Valores en USD calculados a la tasa de cambio oficial BCV de Junio 2019: 7,363.35 Bs.S / USD.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        
+                    {/* Author Information */}
+                    <div className="px-8 pb-8">
+                        <div className="bg-[#f8f9fa] p-6 rounded-lg border-l-4 border-[#2c7be5]">
+                            <h3 className="text-lg font-bold text-[#1e3c72] mb-3">Elaborado por:</h3>
+                            <p className="text-xl text-[#2c7be5] font-semibold">Steven Gómez</p>
+                            <p className="text-gray-600">V-18.666.207</p>
+                            <p className="text-gray-600 mb-3">Gerente de Oficina</p>
+                            <p className="font-semibold text-gray-800 tracking-wide mb-5">LEDEZMA ASESORES INMOBILIARIOS & FINANCIEROS C.A.</p>
+        
+                            <h3 className="text-lg font-bold text-[#1e3c72] mb-3">Certificaciones:</h3>
+                            <div className="flex flex-col space-y-2 items-start">
+                                <div className="flex items-center bg-gray-200/60 text-gray-800 text-sm font-medium py-1 pl-1 pr-3 rounded-full">
+                                    <span className="bg-[#2c7be5] text-white w-5 h-5 rounded-full flex items-center justify-center mr-2 text-xs">
+                                        <i className="fas fa-certificate"></i>
+                                    </span>
+                                    Sociedad Venezolana de Economistas Tasadores N° 2404
+                                </div>
+                                <div className="flex items-center bg-gray-200/60 text-gray-800 text-sm font-medium py-1 pl-1 pr-3 rounded-full">
+                                    <span className="bg-[#2c7be5] text-white w-5 h-5 rounded-full flex items-center justify-center mr-2 text-xs">
+                                        <i className="fas fa-certificate"></i>
+                                    </span>
+                                    SUDEBAN N° P-5.854
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    {/* Footer */}
+                    <div className="p-8 rounded-lg bg-gray-100">
+                        <div className="mt-8 pt-8 border-t border-gray-300 text-center text-gray-600">
+                            <p>Este informe ha sido elaborado como una guía estratégica para la comercialización del inmueble en el contexto actual del mercado venezolano.</p>
+                            <p className="mt-2">© 2025 LEDEZMA ASESORES INMOBILIARIOS & FINANCIEROS C.A. Todos los derechos reservados.</p>
+                        </div>
+                    </div>
+                </>
+            );
+        };
+
+        // --- Component: App ---
+        const App = () => {
+          return (
+            <div className="page-container max-w-[210mm] mx-auto bg-white shadow-lg">
+              <Cover />
+              <ValuationReport />
+            </div>
+          );
+        };
+
+        // --- React DOM Render ---
+        const rootElement = document.getElementById('root');
+        if (!rootElement) {
+          throw new Error("Could not find root element to mount to");
+        }
+        
+        const root = ReactDOM.createRoot(rootElement);
+        root.render(
+          <React.StrictMode>
+            <App />
+          </React.StrictMode>
+        );
+
+    </script>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
